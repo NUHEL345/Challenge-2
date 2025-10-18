@@ -1,4 +1,4 @@
- *{
+*{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
@@ -6,10 +6,10 @@
  }
 body {
   margin: 0;
-  padding: 0;
+  padding: 10%;
   font-family: "Montserrat", sans-serif;
-  background-color: #f0f0f0;
-  color: #222;
+  background-color: #fff;
+  height: auto;
 }
 
 .container {
@@ -17,7 +17,7 @@ body {
   margin: 100px auto 200px auto;
   background-color: #fff;
   padding: 40px;
-  border-radius: 4px;
+  width: 80vw;
 }
 
 h1 {
@@ -41,3 +41,4 @@ a {
 a:hover {
   text-decoration: underline;
 }
+
